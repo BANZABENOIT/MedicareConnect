@@ -158,7 +158,7 @@ export const PatientsView: React.FC<PatientsViewProps> = ({
   });
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-1">
       
       {/* Top Header & Search Filters */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-white p-5 rounded-2xl border border-slate-200 shadow-xs">
@@ -173,7 +173,7 @@ export const PatientsView: React.FC<PatientsViewProps> = ({
 
         <button
           onClick={() => setIsCreatingPatient(true)}
-          className="flex items-center gap-2 px-4 py-2.5 text-xs font-bold text-white bg-teal-600 hover:bg-teal-700 rounded-xl shadow-xs transition-colors cursor-pointer"
+          className="flex items-center gap-2 px-4 py-2.5 text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 rounded-xl shadow-xs transition-colors cursor-pointer"
         >
           <Plus className="w-4 h-4" />
           <span>Créer un Nouveau Patient</span>

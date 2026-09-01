@@ -138,7 +138,7 @@ export const PrescriptionsView: React.FC<PrescriptionsViewProps> = ({
   });
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-1">
       
       {/* Top Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-white p-5 rounded-2xl border border-slate-200 shadow-xs">

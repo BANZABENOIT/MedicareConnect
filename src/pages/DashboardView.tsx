@@ -104,10 +104,10 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
   };
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-2">
       
       {/* Clean Utility Minimal Welcome Header */}
-      <div className="glass-card p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div className="glass-card p-6 flex flex-col md:flex-row md:items-center justify-between rounded-2xl gap-4">
         <div className="space-y-1">
           <div className="flex items-center gap-2">
             <span className="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-50 text-blue-700 border border-blue-200/60">
@@ -127,7 +127,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
         <div className="flex flex-wrap gap-2.5">
           <button
             onClick={() => onOpenNewPatientModal ? onOpenNewPatientModal() : onNavigate('patients')}
-            className="flex items-center gap-1.5 px-4 py-2 text-xs font-semibold bg-blue-600 hover:bg-blue-700 text-white rounded-full shadow-lg shadow-blue-600/20 active:scale-95 transition-all cursor-pointer"
+            className="flex items-center gap-1.5 px-4 py-2 text-xs font-semibold bg-blue-600 hover:bg-blue-700 text-white rounded-full shadow-sm shadow-blue-600/20 active:scale-95 transition-all cursor-pointer"
           >
             <Plus className="w-3.5 h-3.5" />
             <span>Nouveau Patient</span>
@@ -155,7 +155,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
         {/* Card 1: Total Patients */}
         <div 
           onClick={() => onNavigate('patients')}
-          className="glass-card p-5 hover:border-blue-300 transition-all cursor-pointer group"
+          className="glass-card p-5 hover:border-blue-300 transition-all cursor-pointer rounded-2xl group"
         >
           <div className="flex items-center justify-between">
             <span className="text-xs font-semibold text-slate-400 uppercase tracking-wider">Patients Enregistrés</span>
@@ -175,7 +175,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
         {/* Card 2: RDV Aujourd'hui */}
         <div 
           onClick={() => onNavigate('appointments')}
-          className="glass-card p-5 hover:border-blue-300 transition-all cursor-pointer group"
+          className="glass-card p-5 hover:border-blue-300 transition-all cursor-pointer rounded-2xl group"
         >
           <div className="flex items-center justify-between">
             <span className="text-xs font-semibold text-slate-400 uppercase tracking-wider">Rendez-vous du Jour</span>
@@ -195,7 +195,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
         {/* Card 3: Alertes Stocks */}
         <div 
           onClick={() => onNavigate('pharmacy')}
-          className="glass-card p-5 hover:border-rose-300 transition-all cursor-pointer group"
+          className="glass-card p-5 hover:border-rose-300 transition-all cursor-pointer rounded-2xl group"
         >
           <div className="flex items-center justify-between">
             <span className="text-xs font-semibold text-slate-400 uppercase tracking-wider">Alertes Pharmacie</span>
@@ -217,7 +217,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
         {/* Card 4: Recettes & Facturation */}
         <div 
           onClick={() => onNavigate('billing')}
-          className="glass-card p-5 hover:border-blue-300 transition-all cursor-pointer group"
+          className="glass-card p-5 hover:border-blue-300 transition-all cursor-pointer rounded-2xl group"
         >
           <div className="flex items-center justify-between">
             <span className="text-xs font-semibold text-slate-400 uppercase tracking-wider">Recettes Encaissées</span>
@@ -244,7 +244,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
         
         {/* Left 2 Cols: Activity Chart */}
-        <div className="lg:col-span-2 glass-card p-6">
+        <div className="lg:col-span-2 glass-card rounded-2xl p-6">
           <div className="flex items-center justify-between mb-4">
             <div>
               <h2 className="text-base font-bold text-slate-800">Activité Médicale Hebdomadaire</h2>
@@ -287,7 +287,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
         </div>
 
         {/* Right 1 Col: Waiting Room Live Feed */}
-        <div className="glass-card p-6 flex flex-col justify-between">
+        <div className="glass-card p-6 flex flex-col justify-between rounded-2xl">
           <div>
             <div className="flex items-center justify-between mb-4">
               <div className="flex items-center gap-2">
@@ -351,7 +351,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         
         {/* Alerts & Critical Stock list */}
-        <div className="glass-card p-6">
+        <div className="glass-card p-6 rounded-2xl">
           <div className="flex items-center justify-between mb-4">
             <div className="flex items-center gap-2">
               <AlertTriangle className="w-4 h-4 text-amber-500" />
@@ -396,7 +396,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
         </div>
 
         {/* Audit Trail & Traceability */}
-        <div className="glass-card p-6">
+        <div className="glass-card p-6 rounded-2xl">
           <div className="flex items-center justify-between mb-4">
             <div className="flex items-center gap-2">
               <ShieldCheck className="w-4 h-4 text-blue-600" />

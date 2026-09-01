@@ -226,7 +226,7 @@ export const Navbar: React.FC<NavbarProps> = ({
         </div>
 
         {/* Primary Action Button */}
-        <div className="relative">
+        {/* <div className="relative">
           <button
             onClick={() => {
               if (onOpenNewPatientModal) {
@@ -242,7 +242,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             <Plus className="w-4 h-4 stroke-[2.5]" />
             <span>Nouveau Patient</span>
           </button>
-        </div>
+        </div> */}
 
         {/* User Role Profile Switcher */}
         <div className="relative pl-1">
